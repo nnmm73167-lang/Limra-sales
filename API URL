@@ -1,0 +1,10 @@
+services    API ="https://limra-sales-and-services.onrender.com/api/services"
+
+BRAND API ="https://limra-sales-and-services.onrender.com/api/brands"
+
+API BLOGS ="https://limra-sales-and-services.onrender.com/api/blogs"
+
+API PROJECTS = "
+https://limra-sales-and-services.onrender.com/api/projects"
+
+LIMRA VERCEL LINK = "https://limra-sales-and-services.vercel.app/"

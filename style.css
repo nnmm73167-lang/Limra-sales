@@ -1,0 +1,182 @@
+:root {
+  --bg-primary: #d0edf7;
+  --bg-secondry: #0e3b51;
+  --bg-tertiry:#ffffff;
+  --text-primary: #ffffff;
+  --text-secondry: #3395cb;
+  --text-tertiary: #083045;
+  --border-primary: #38bdf8;
+  --fa-family-classic: "Font Awesome 7 Free";
+  --fa-font-solid: normal 900 1em / 1 var(--fa-family-classic);
+  --fa-style-family-classic: var(--fa-family-classic);
+  
+}
+button {
+  display: flex;
+  text-align: center;
+  padding: 14px;
+
+  gap: 4px;
+  background: linear-gradient(to right, #075070, #0785b7);
+  color: var(--text-primary);
+  border: none;
+  padding: 14px;
+  transition: 0.3s;
+}
+button:hover {
+  cursor: pointer;
+
+  transform: translateY(-3px);
+}
+.btnPrimary {
+  border-radius: 24px;
+}
+.btnSecondry {
+  border-radius: 12px;
+}
+a {
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 4px;
+  background-color: var(--bg-primary);
+  align-items: center;
+  gap: 6;
+  position: static;
+}
+.logo {
+  width: 190px;
+}
+.navLnks {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  font-size: 8px;
+
+  cursor: pointer;
+}
+.hero {
+  background-image: url("heroImage.png");
+  height: 590px;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-div {
+  width: 450px;
+  color: var(--text-primary);
+}
+.hero-div p {
+  color: #bae6fd;
+  padding-bottom: 10px;
+}
+.hero-div div {
+  display: flex;
+  padding-bottom: 10px;
+  gap: 20px;
+}
+
+.sectionHeading {
+  background-color: #d0edf7;
+  border: 1px solid #0693cb;
+ padding: 0 19p;
+  text-align: center;
+  border-radius: 22px;
+  margin-top: 40px;
+  padding: 8px;
+  color: #0693cb;
+}
+.section{
+
+}
+.hero-grid {
+  width: 100vw;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: var(--bg-secondry);
+  height: 150px;
+}
+.hero-grid .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+.card-text {
+  width: 10px;
+  width: 300px;
+}
+.hero-grid p {
+  font-size: 15px;
+  color: #6f8fa9;
+}
+.card-text h5 {
+  color: (var(--text-primary));
+  font-size: 20px;
+}
+.grid-logo {
+  height: 20px;
+  width: 20px;
+  background-color: #133257;
+  padding: 10px;
+  border-radius: 50%;
+  border: 1px solid var(--border-primary);
+  color: var(--text-primary);
+}
+.about {
+  display: flex;
+  justify-content: center;
+  background-color: var(--bg-primary);
+  width: 100vw;
+  text-align: center;
+}
+.about a {
+  color: #0696d2;
+  margin-top: 10px;
+}
+.Aboutcontainers {
+  display: flex;
+  width: 80vw;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.Aboutcontainer {
+  background: linear-gradient(to right, #073b53, #0688bc);
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  color: var(--text-primary);
+  width: 250px;
+}
+
+.category {
+  display: flex;
+  justify-content: center;
+  background-color: var(--bg-primary);
+  width: 100vw;
+  text-align: center;
+}
+.category-Heading-Section {
+  display: flex;
+  justify-content: space-between;
+}
+.category-Heading-Section h4 {
+  font-size: 33px;
+}
+.ourStory-Text{
+  
+}
+
+#category-span{
+
+  width: 280px;
+}
+#Category-subHeading{
+  height: 20px;
+  margin: 40px 0 0  10px;
+  background-color: var(--bg-tertiry);
+}
